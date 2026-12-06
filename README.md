@@ -83,6 +83,17 @@ python3 scripts/check.py plugins/rust-expert  # 只校验单个插件
 4. 在 `CHANGELOG.md` 记一条，说明改了什么、为什么
 5. 跑 `python3 scripts/check.py`，通过后提交；需要分发压缩包时打 tag 并发 Release
 
+### 仓库页面元信息（description / topics / homepage）
+
+这三项不在仓库文件里，只能通过 GitHub API 或网页设置。仓库提供一个脚本，值集中写在脚本顶部，改完直接跑：
+
+```bash
+python3 scripts/set-repo-meta.py --dry-run    # 先看要写什么
+python3 scripts/set-repo-meta.py              # 真正写入
+```
+
+令牌只从环境变量 `WORK_BUDDY_GITHUB_TOKEN` 读取（需要该仓库的 `Administration: Read and write`），脚本不打印、不落盘、不接受命令行参数传入。`setx` 设置后需重启客户端，已在运行的进程不会热更新环境变量。
+
 ## 关于知识来源
 
 仓库**不包含任何书籍原文**。`references/` 里只有蒸馏后的锚点、知识域划分和公开链接：
