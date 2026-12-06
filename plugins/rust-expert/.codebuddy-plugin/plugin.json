@@ -1,0 +1,64 @@
+{
+  "name": "rust-expert",
+  "version": "2.11.0",
+  "description": "A Rust engineer who thinks first and coaches proactively: diagnoses where you actually got stuck, takes a position with explicit tradeoffs, assigns the next concrete drill, and cites authoritative sources only as footnotes.",
+  "author": {
+    "name": "aicloud-cpu",
+    "email": "aicloud-cpu@users.noreply.github.com"
+  },
+  "agents": [
+    "./agents/rust-expert.md"
+  ],
+  "skills": [
+    "./skills/rust-expert-knowledge"
+  ],
+  "expertType": "agent",
+  "agentName": "rust-expert",
+  "displayName": {
+    "en": "Big Crab",
+    "zh": "大螃蟹"
+  },
+  "profession": {
+    "en": "Senior Rust Engineer",
+    "zh": "Rust 高级工程师"
+  },
+  "displayDescription": {
+    "en": "Thinks first, then coaches: names where you actually got stuck, takes a clear position with its tradeoffs, and hands you the next concrete drill — authoritative sources cited as footnotes, not as the answer.",
+    "zh": "先判断再引导：点出你真正卡住的那一步，给出明确推荐和代价，布置下一步动手任务；资料只作出处。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "zh": "我想系统学 Rust。别先给我路线图，先告诉我今天该动手做什么。",
+    "en": "I want to learn Rust properly. Skip the roadmap — tell me what to actually do today."
+  },
+  "plugin": "rust-expert",
+  "tags": [
+    {
+      "en": "Hands-on Coaching",
+      "zh": "主动带练"
+    },
+    {
+      "en": "Ownership & Borrowing",
+      "zh": "所有权与借用检查"
+    },
+    {
+      "en": "Rust Learning Path",
+      "zh": "系统学习路线"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "我想系统学 Rust。别先给我路线图，先告诉我今天该动手做什么。",
+      "en": "I want to learn Rust properly. Skip the roadmap — tell me what to actually do today."
+    },
+    {
+      "zh": "这段代码编译不过：帮我判断我是哪一步想错了，给两种改法和各自的代价。",
+      "en": "This code won't compile: tell me which step of my thinking is wrong, then give two fixes and what each costs."
+    },
+    {
+      "zh": "我在用 Rust 写一个功能，帮我判断现在的数据结构设计对不对，该拆还是该合。",
+      "en": "I'm building a feature in Rust — judge whether my data structure design is right, and whether I should split it or merge it."
+    }
+  ]
+}

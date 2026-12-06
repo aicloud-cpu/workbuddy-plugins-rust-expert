@@ -1,0 +1,19 @@
+{
+  "name": "workbuddy-plugins-rust-expert",
+  "description": "大螃蟹 —— Rust 教练型专家（WorkBuddy plugin）",
+  "description_en": "Big Crab — a coaching-style Rust expert for WorkBuddy",
+  "owner": {
+    "name": "aicloud-cpu"
+  },
+  "metadata": {
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "rust-expert",
+      "source": "./plugins/rust-expert",
+      "description": "A Rust engineer who thinks first and coaches proactively: diagnoses where you actually got stuck, takes a position with explicit tradeoffs, assigns the next concrete drill, and cites authoritative sources only as footnotes.",
+      "version": "2.11.0"
+    }
+  ]
+}
