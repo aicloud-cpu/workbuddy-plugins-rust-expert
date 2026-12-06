@@ -81,7 +81,14 @@ python3 scripts/check.py plugins/rust-expert  # 只校验单个插件
 2. 提升 `plugins/rust-expert/.codebuddy-plugin/plugin.json` 的 `version`
 3. **同步** `.codebuddy-plugin/marketplace.json` 里该插件的 `version`（不一致会被 CI 拦下）
 4. 在 `CHANGELOG.md` 记一条，说明改了什么、为什么
-5. 跑 `python3 scripts/check.py`，通过后提交；需要分发压缩包时打 tag 并发 Release
+5. 跑 `python3 scripts/check.py`，通过后提交
+6. 发 Release：tag 与插件版本一致，notes 自动取 `CHANGELOG.md` 里对应版本的小节
+
+   ```bash
+   python3 scripts/release.py --asset dist/rust-expert.zip
+   ```
+
+   已存在的 release 不会重复创建，只补资产，可安全重跑
 
 ### 仓库页面元信息（description / topics / homepage）
 
