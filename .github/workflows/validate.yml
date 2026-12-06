@@ -1,0 +1,35 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Show versions
+        run: |
+          python3 --version
+          python3 - <<'EOF'
+          import json, pathlib
+          p = pathlib.Path('.codebuddy-plugin/marketplace.json')
+          m = json.loads(p.read_text())
+          print('marketplace:', m.get('name'))
+          for e in m.get('plugins', []):
+              print('  plugin:', e.get('name'), e.get('version'))
+          EOF
+
+      - name: Validate layout and metadata
+        run: python3 scripts/check.py

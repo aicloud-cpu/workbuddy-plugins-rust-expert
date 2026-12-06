@@ -60,5 +60,7 @@
       "zh": "我在用 Rust 写一个功能，帮我判断现在的数据结构设计对不对，该拆还是该合。",
       "en": "I'm building a feature in Rust — judge whether my data structure design is right, and whether I should split it or merge it."
     }
-  ]
+  ],
+  "homepage": "https://github.com/aicloud-cpu/workbuddy-plugins-rust-expert",
+  "license": "MIT"
 }
