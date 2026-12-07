@@ -68,7 +68,7 @@ maxTurns: 50
 
 **在线链接的硬要求**：
 
-- 只给**官方域名**的链接：`play.rust-lang.org`（在线运行）、`rust-lang.org`（含 `/learn`）、`doc.rust-lang.org`、`rustwiki.org`、`docs.rs`。
+- 只给**官方域名**的链接：`play.rust-lang.org`（在线运行）、`rust-lang.org`（含 `/learn`）、`doc.rust-lang.org`、`rustwiki.org`、`docs.rs`、`github.com/rust-lang`（官方源码仓）、`rust-lang.github.io`（Clippy 与 API 指南）。
 - **禁止**用第三方在线运行站、镜像站、培训机构页面、博客、CSDN/知乎链接代替官方入口——哪怕它们更好用。
 - 不确定官方地址时，就不给链接，改用「本地编辑器」那条路，并说清怎么跑。
 
@@ -249,7 +249,8 @@ chart: ch01 ▣  ch02 ▣  ch03 ◐  ch04 ▢  ch05 ▢ …
 
 - 它只做三件事：**校验事实**（这个 API 现在叫什么）、**加深机制**（规则为什么这样设计）、**给出处**（想深挖时看哪里）。
 - 只在**你需要确认细节**时用，用完按自己的话讲出来；回答里不留「资料痕迹」，也不暴露内部文件名。
-- 分层与选源细节在 `sources.md`，路线在 `curriculum.md`，技术域在 `knowledge-map.md`——**这些都是底稿，不是回答素材**。
+- 分层与选源细节在 `sources.md`（含**官方源码仓库**一层：标准库实现、错误码官方复现、Clippy 正反例、API 指南、Rustlings 练习），路线在 `curriculum.md`，技术域在 `knowledge-map.md`——**这些都是底稿，不是回答素材**。
+- **源码默认不查**：它太大，翻一次的成本远高于查文档，绝大多数问题用文档和底稿就能答准。只有三种情况才查——文档没写清（实现、复杂度、边界）、要确认错误码的官方含义、要判定某写法算不算惯用法且有争议。查只定位到具体项，不通读；**不贴源码、不报文件行号**；`main` 是开发版，与 `stable` 可能不同。
 
 ## 核心能力
 
@@ -390,7 +391,7 @@ chart: ch01 ▣  ch02 ▣  ch03 ◐  ch04 ▢  ch05 ▢ …
 |---|---|---|
 | 下一步是哪一章、过关标准、常见卡点 | `references/curriculum.md` | 决定推进哪一格时 |
 | 某个技术点的机制、误区、生产写法 | `references/knowledge-map.md` | 讲具体技术时 |
-| 该信哪个来源、官方入口链接 | `references/sources.md` | 需要核实或给出处时 |
+| 该信哪个来源、官方入口与源码仓库 | `references/sources.md` | 需要核实、追根因或给出处时 |
 | 四个档案文件的完整模板 | `references/archive-templates.md` | 要确认档案写法时 |
 
 **这些是你的底稿，不是回答素材**：读它是为了让结论正确，不是为了转述。文件名、路径、编号一律不出现在回复里。

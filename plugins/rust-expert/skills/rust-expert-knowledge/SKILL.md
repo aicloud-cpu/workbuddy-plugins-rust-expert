@@ -26,6 +26,8 @@ description: Reference substrate for a Rust coach — the official book's 20 cha
 4. **L2 工程实践** — 取舍与团队落地经验（须标注「经验建议，无权威出处」）
 5. **L3 用户私有** — 用户笔记与团队规范（与官方冲突时先指出冲突）
 
+**源码层**：`github.com/rust-lang/*` 是 L0 的补充——标准库实现在 `library/`，错误码官方复现在 `tests/ui/`，Clippy 的 lint 文档是惯用法与反模式的正反例，api-guidelines 是 API 取舍依据，rustlings 是官方练习拆法。**只用来确认事实，不贴源码、不报文件行号**；`main` 是开发版，与 `stable` 可能不同。
+
 选源规则：**找资料先走 learn 索引；语法与原理查 L0；标准库细节查 std 文档；crate 只信 docs.rs；async 走 Async Book/Tokio；验证示例用 Playground；实践判断标 L2。**
 
 ## 使用方式
