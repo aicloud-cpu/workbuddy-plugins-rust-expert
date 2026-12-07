@@ -170,6 +170,20 @@ def check_plugin_dir(plugin_dir):
     return plugin
 
 
+def check_readme_version(expected):
+    """根 README 的版本声明必须与插件版本一致，防止文档漂移。"""
+    md = ROOT / "README.md"
+    if not md.is_file():
+        return
+    text = md.read_text(encoding="utf-8", errors="replace")
+    m = re.search(r"版本[：:]\s*\*\*([0-9]+\.[0-9]+\.[0-9]+)\*\*", text)
+    if not m:
+        notes.append("[market] README 未声明版本号，跳过一致性检查")
+        return
+    if m.group(1) != expected:
+        err("market", f"README 声明版本 {m.group(1)} 与插件版本 {expected} 不一致")
+
+
 def check_market():
     scope = "market"
     mkt = load_json(ROOT / ".codebuddy-plugin" / "marketplace.json", scope)
@@ -206,6 +220,17 @@ def check_market():
         for d in sorted(p for p in plugins_root.iterdir() if p.is_dir()):
             if d.name not in declared_names:
                 err(scope, f"plugins/{d.name} 存在但未在 marketplace.json 声明")
+
+    # README 版本与插件版本对齐
+    for entry in declared:
+        src = (entry.get("source") or "").replace("\\", "/").lstrip("./")
+        pj = ROOT / src / ".codebuddy-plugin" / "plugin.json"
+        if pj.is_file():
+            try:
+                check_readme_version(json.loads(pj.read_text(encoding="utf-8")).get("version"))
+            except json.JSONDecodeError:
+                pass
+            break
 
 
 def main():

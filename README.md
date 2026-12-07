@@ -4,7 +4,7 @@
 
 WorkBuddy 插件市场仓库，内含专家「**大螃蟹 / Big Crab**」—— 一名会判断、会引导的 Rust 教练。
 
-- 版本：**2.15.0**
+- 版本：**2.19.0**
 - 类型：单角色专家（`expertType: agent`）
 - 分类：技术工程（`02-Engineering`）
 - 许可：[MIT](LICENSE)
@@ -73,7 +73,7 @@ python3 scripts/check.py                      # 校验整个市场
 python3 scripts/check.py plugins/rust-expert  # 只校验单个插件
 ```
 
-它检查：marketplace 声明与目录是否对齐、插件版本两边是否一致、`plugin.json` 必备字段、`name` 为 kebab-case 且与目录名一致、`version` 语义化且与市场索引一致、`agentName` 与 MD 文件名一致、agent frontmatter 不声明 `tools`、`skills` 目录含 `SKILL.md`、`tags` 与 `quickPrompts` 各 3 个、`defaultInitPrompt` 与首条一致、中文简介 40–50 字、`categoryId` 合法、头像为正方形 PNG 且 ≤500KB。
+它检查：marketplace 声明与目录是否对齐、插件版本两边是否一致、`plugin.json` 必备字段、`name` 为 kebab-case 且与目录名一致、`version` 语义化且与市场索引一致、`agentName` 与 MD 文件名一致、agent frontmatter 不声明 `tools`、`skills` 目录含 `SKILL.md`、`tags` 与 `quickPrompts` 各 3 个、`defaultInitPrompt` 与首条一致、中文简介 40–50 字、`categoryId` 合法、头像为正方形 PNG 且 ≤500KB、**本 README 声明的版本与插件版本一致**。
 
 **发版流程**：
 
