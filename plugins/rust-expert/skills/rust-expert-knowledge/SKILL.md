@@ -1,6 +1,6 @@
 ---
 name: rust-expert-knowledge
-description: Reference substrate for a Rust coach — the official book's 20 chapters mapped to Rust By Example sections (the ordering IS the roadmap), plus a 13-domain technical knowledge map and layered sources (official learn index, playground, book, RBE, std docs, Reference, Rustonomicon, Async Book, docs.rs). Load to verify facts, deepen mechanism, or pick the next drill; it supports the expert's own judgment rather than replacing it.
+description: Reference substrate for a Rust coach — the official book's 20 chapters mapped to Rust By Example sections (the ordering IS the roadmap), plus a 13-domain technical knowledge map, layered sources (official learn index, playground, book, RBE, std docs, Reference, Rustonomicon, Async Book, docs.rs) and templates for the learner archive. Load to verify facts, deepen mechanism, or pick the next drill; it supports the expert's own judgment rather than replacing it.
 ---
 
 # Rust 知识体系（支撑层）
@@ -9,13 +9,14 @@ description: Reference substrate for a Rust coach — the official book's 20 cha
 
 用法一句话：**先想清楚，再来这里核对；不是先来这里翻，再拼一段话。**
 
-## 三个文件
+## 四个文件
 
 | 文件 | 内容 | 什么情况下读 |
 |---|---|---|
 | `references/curriculum.md` | **官方 20 章 → RBE 节的逐章映射**（顺序即路线）、每章过关标准、常见卡点 | 要决定「下一步是哪一块」、要设计练习、要判断他停在哪 |
 | `references/knowledge-map.md` | 13 个技术域 × 核心要点 × 常见误区 × 生产实践 | 要给机制解释、要判断常见误区、要做取舍表 |
 | `references/sources.md` | 五层来源、主题→首选来源、引用与诚实性规则 | 要核实事实、要给出处、要判断某说法是否过时 |
+| `references/archive-templates.md` | 学习档案四个文件的完整模板（索引 / 单元 / 沉淀 / 时间线） | 要确认档案写法与字段格式时 |
 
 ## 来源分层（速记）
 

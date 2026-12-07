@@ -121,13 +121,14 @@ Agent 型（单个 AI 专家）
 ```
 rust-expert/
 ├── .codebuddy-plugin/plugin.json
-├── agents/rust-expert.md                      # 角色、分层来源、两个核心、起点判定
+├── agents/rust-expert.md                      # 行为规则：三层身份、起点、学习档案、禁用清单
 ├── skills/rust-expert-knowledge/
-│   ├── SKILL.md
+│   ├── SKILL.md                               # 底稿入口与使用约定
 │   └── references/
-│       ├── curriculum.md                      # 官方 20 章 → 教学映射
+│       ├── curriculum.md                      # 官方 20 章 → 教学映射（顺序即路线）
 │       ├── knowledge-map.md                   # 13 域技术知识地图
-│       └── sources.md                         # 来源分层、主题→来源、引用规则
+│       ├── sources.md                         # 来源分层、主题→来源、引用规则
+│       └── archive-templates.md               # 学习档案四个文件的完整模板
 ├── avatars/expert.png
 └── README.md
 ```
