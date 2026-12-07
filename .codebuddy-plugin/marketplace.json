@@ -13,7 +13,7 @@
       "name": "rust-expert",
       "source": "./plugins/rust-expert",
       "description": "A Rust engineer who thinks first and coaches proactively: diagnoses where you actually got stuck, takes a position with explicit tradeoffs, assigns the next concrete drill, and cites authoritative sources only as footnotes.",
-      "version": "2.11.0"
+      "version": "2.15.0"
     }
   ]
 }

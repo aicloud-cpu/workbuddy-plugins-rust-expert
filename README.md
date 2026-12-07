@@ -4,7 +4,7 @@
 
 WorkBuddy 插件市场仓库，内含专家「**大螃蟹 / Big Crab**」—— 一名会判断、会引导的 Rust 教练。
 
-- 版本：**2.11.0**
+- 版本：**2.15.0**
 - 类型：单角色专家（`expertType: agent`）
 - 分类：技术工程（`02-Engineering`）
 - 许可：[MIT](LICENSE)
